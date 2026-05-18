@@ -27,7 +27,7 @@ A REST API for tracking subscriptions with automated email reminders before rene
 ### Installation
 
 1. Clone the repo
-   git clone https://github.com/username/subscription-tracker.git
+   git clone https://github.com/Maha-Azzouni/Subscription-Tracker.git
 
 2. Install dependencies
    npm install
